@@ -7,7 +7,6 @@ from rest_framework import status
 from rest_framework.viewsets import mixins, GenericViewSet
 from rest_framework_simplejwt.tokens import RefreshToken
 from django.contrib.auth.decorators import login_required
-from django.http import JsonResponse
 
 from applications.accounts.models import Profile
 from applications.accounts.permissions import IsProfileOwner
